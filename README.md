@@ -57,7 +57,7 @@ python Agent.py --train
 
 **Run/evaluate the trained agent:**
 ```bash
-python Agent.py --run
+python Agent.py --train flappybirdv0
 ```
 
 Hyperparameters (learning rate, discount factor, epsilon decay, replay buffer
